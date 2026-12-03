@@ -44,3 +44,6 @@ p{margin:0;color:var(--mut);line-height:1.4}
 .grp{width:100%;padding:12px;border-radius:14px;border:1px solid var(--bd);background:var(--card)}
 .grp .gl{font-size:.85rem;font-weight:700;color:var(--mut);margin-bottom:10px}
 .grp .none{color:var(--mut);font-size:.9rem}
+.big.sm{font-size:1.9rem}
+.names{display:flex;flex-direction:column;gap:8px;width:100%}
+.in{width:100%;padding:14px;font-size:1.05rem;border-radius:12px;border:1px solid var(--bd);background:var(--card);color:var(--fg);-webkit-user-select:text;user-select:text}
