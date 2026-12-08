@@ -47,3 +47,8 @@ p{margin:0;color:var(--mut);line-height:1.4}
 .big.sm{font-size:1.9rem}
 .names{display:flex;flex-direction:column;gap:8px;width:100%}
 .in{width:100%;padding:14px;font-size:1.05rem;border-radius:12px;border:1px solid var(--bd);background:var(--card);color:var(--fg);-webkit-user-select:text;user-select:text}
+.row{display:flex;gap:10px;align-items:center;justify-content:center;width:100%}
+.stepper button{width:56px;height:56px;font-size:1.8rem;border-radius:14px;border:1px solid var(--bd);background:var(--card);color:var(--fg)}
+.stepper .n{font-size:3rem;font-weight:800;min-width:80px}
+.ms .x{font-size:.65rem;font-weight:700;color:var(--bad)}
+.ms.s .x,.ms.f .x{color:#fff}
