@@ -90,8 +90,10 @@ function render(){
  else if(st.step==='board'){
   if(over()){
    var win=resistanceWon();
+   var impNames=[];for(var z=0;z<st.n;z++)if(st.roles[z]==='i')impNames.push(st.names[z]);
    var why=spiesWinByRefusal()?'5 equipes recusadas':(win?'3 missões com sucesso':'3 missões falharam');
    h(boardHtml()+'<div class="res '+(win?'s':'f')+'"><div class="big">'+(win?'A RESISTÊNCIA VENCEU':'OS ESPIÕES VENCERAM')+'</div><p style="color:#fff">'+why+'</p></div>'+
+    '<div class="grp"><div class="gl">'+(impNames.length===1?'O impostor era':'Os impostores eram')+'</div><div class="imps">'+impNames.map(function(n2){return '<span class="imp">🕵️ '+esc(n2)+'</span>'}).join('')+'</div></div>'+
     '<div class="row2"><button class="btn alt" id="undo">Desfazer última</button><button class="btn" id="nw" style="padding:14px;font-size:1rem">Novo jogo</button></div>');
    $('nw').onclick=function(){reset();render()};
    $('undo').onclick=function(){

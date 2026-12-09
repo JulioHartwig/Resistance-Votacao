@@ -52,3 +52,5 @@ p{margin:0;color:var(--mut);line-height:1.4}
 .stepper .n{font-size:3rem;font-weight:800;min-width:80px}
 .ms .x{font-size:.65rem;font-weight:700;color:var(--bad)}
 .ms.s .x,.ms.f .x{color:#fff}
+.imps{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.imp{padding:10px 16px;border-radius:12px;background:var(--bad);color:#fff;font-weight:700;font-size:1.05rem}
